@@ -69,3 +69,10 @@ Examples:
 - find . -name 'file.txt'         # find a file by name
 - find . -type d -name 'backup'   # find directories named 'backup'
 - find . -size +10M               # find files larger than 10MB
+
+### chmod
+Change file permissions using symbolic or numeric modes.
+Examples:
+- chmod +x script.sh            # make script executable
+- chmod 644 file.txt            # owner read/write, group & others read
+- chmod -R 755 project/         # recursive change for directories
