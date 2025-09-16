@@ -48,3 +48,10 @@ Examples:
 - mv old.txt new.txt     # rename
 - mv notes.txt docs/     # move into folder
 - mv -iv *.png images/   # prompt+verbose
+
+### cat
+Concatenate/print files to stdout; combine files; quick preview.
+Examples:
+- cat README.md
+- cat a.txt b.txt > combo.txt     # combine into new file
+- cat -n README.md                # show line numbers
