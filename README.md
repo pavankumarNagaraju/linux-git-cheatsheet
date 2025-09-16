@@ -83,3 +83,10 @@ Examples:
 - git add README.md            # stage a single file
 - git add .                     # stage all changes in current folder
 - git add -p                     # interactively stage hunks of a file
+
+### git commit
+Save staged changes as a snapshot in Git history.
+Examples:
+- git commit -m 'Initial commit'            # commit with message
+- git commit -am 'Quick update'             # stage & commit tracked files in one step
+- git commit --amend                        # edit last commit message or content
