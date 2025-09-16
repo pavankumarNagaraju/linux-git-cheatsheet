@@ -8,7 +8,7 @@
 | pwd | Print the current directory path you are in | pwd |
 | ls | List files and directories. Common flags: `-l` (detailed view), `-a` (show hidden files), `-h` (human-readable sizes) | ls -lah |
 | cd | Change directory. Use `cd -` to jump back, `cd ~` to go home | cd - |
-| mkdir | Make a new directory | mkdir test_folder |
+| mkdir | Create one or more directories. Use `-p` to create parent directories if they don't exist | mkdir -p projects/demo |
 | touch | Create an empty file | touch file.txt |
 | cp | Copy files | cp a.txt b.txt |
 | mv | Move or rename files | mv old.txt new.txt |
