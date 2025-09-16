@@ -7,7 +7,7 @@
 |----------|-------------|---------|
 | pwd | Print the current directory path you are in | pwd |
 | ls | List files and directories. Common flags: `-l` (detailed view), `-a` (show hidden files), `-h` (human-readable sizes) | ls -lah |
-| cd | Change directory | cd /usr/local |
+| cd | Change directory. Use `cd -` to jump back, `cd ~` to go home | cd - |
 | mkdir | Make a new directory | mkdir test_folder |
 | touch | Create an empty file | touch file.txt |
 | cp | Copy files | cp a.txt b.txt |
