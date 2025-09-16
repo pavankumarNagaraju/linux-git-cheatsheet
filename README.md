@@ -5,7 +5,7 @@
 ## Linux Commands
 | Command | Description | Example |
 |----------|-------------|---------|
-| pwd | Print working directory | pwd |
+| pwd | Print the current directory path you are in | pwd |
 | ls | List files | ls -la |
 | cd | Change directory | cd /usr/local |
 | mkdir | Make a new directory | mkdir test_folder |
