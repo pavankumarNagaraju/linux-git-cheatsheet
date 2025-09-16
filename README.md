@@ -41,3 +41,10 @@ Examples:
 - cp a.txt b.txt
 - cp -r src/ backup/
 - cp -iv report.pdf ~/Documents/
+
+### mv
+Move or rename files/directories. Use -i to prompt before overwrite, -v for verbose.
+Examples:
+- mv old.txt new.txt     # rename
+- mv notes.txt docs/     # move into folder
+- mv -iv *.png images/   # prompt+verbose
