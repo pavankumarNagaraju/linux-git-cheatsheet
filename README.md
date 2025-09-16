@@ -34,3 +34,10 @@ Creates an empty file or updates the timestamp.
 Examples:
 - `touch notes.txt`
 - `touch -t 202501011200 file.txt`  # set specific timestamp (YYYYMMDDhhmm)
+
+### cp
+Copy files or directories. Useful flags: -r (recursive), -i (prompt), -v (verbose)
+Examples:
+- cp a.txt b.txt
+- cp -r src/ backup/
+- cp -iv report.pdf ~/Documents/
