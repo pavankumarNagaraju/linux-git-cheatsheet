@@ -90,3 +90,10 @@ Examples:
 - git commit -m 'Initial commit'            # commit with message
 - git commit -am 'Quick update'             # stage & commit tracked files in one step
 - git commit --amend                        # edit last commit message or content
+
+### git merge
+Combine changes from another branch into the current one.
+Examples:
+- git merge feature-branch                # merge into current branch
+- git merge --no-ff feature-branch        # keep merge history visible
+- git merge --abort                        # cancel a merge in progress
