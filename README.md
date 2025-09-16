@@ -55,3 +55,10 @@ Examples:
 - cat README.md
 - cat a.txt b.txt > combo.txt     # combine into new file
 - cat -n README.md                # show line numbers
+
+### grep
+Search for patterns in files. Flags: -i (ignore case), -R (recursive), -n (line numbers)
+Examples:
+- grep 'TODO' README.md
+- grep -Rin 'error' .        # recursive, case-insensitive, with line numbers
+- grep -E 'foo|bar' file.txt # extended regex (alternation)
