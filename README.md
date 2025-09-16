@@ -1,0 +1,30 @@
+# Linux + Git Command Cheat Sheet
+
+> A quick reference guide for basic Linux and Git commands.
+
+## Linux Commands
+| Command | Description | Example |
+|----------|-------------|---------|
+| pwd | Print working directory | pwd |
+| ls | List files | ls -la |
+| cd | Change directory | cd /usr/local |
+| mkdir | Make a new directory | mkdir test_folder |
+| touch | Create an empty file | touch file.txt |
+| cp | Copy files | cp a.txt b.txt |
+| mv | Move or rename files | mv old.txt new.txt |
+| rm | Remove files | rm file.txt |
+| cat | Display file contents | cat file.txt |
+| grep | Search text inside files | grep "hello" file.txt |
+
+## Git Commands
+| Command | Description | Example |
+|----------|-------------|---------|
+| git init | Initialize a Git repository | git init |
+| git status | Check repo status | git status |
+| git add | Stage changes | git add README.md |
+| git commit | Save changes | git commit -m "message" |
+| git branch | Create or list branches | git branch |
+| git checkout | Switch branches | git checkout branch_name |
+| git merge | Merge a branch into main | git merge branch_name |
+| git push | Push changes to GitHub | git push origin main |
+
