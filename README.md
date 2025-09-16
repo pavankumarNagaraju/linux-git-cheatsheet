@@ -76,3 +76,10 @@ Examples:
 - chmod +x script.sh            # make script executable
 - chmod 644 file.txt            # owner read/write, group & others read
 - chmod -R 755 project/         # recursive change for directories
+
+### git add
+Stage changes for the next commit. Use '.' to stage all changes.
+Examples:
+- git add README.md            # stage a single file
+- git add .                     # stage all changes in current folder
+- git add -p                     # interactively stage hunks of a file
