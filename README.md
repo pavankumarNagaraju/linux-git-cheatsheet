@@ -6,7 +6,7 @@
 | Command | Description | Example |
 |----------|-------------|---------|
 | pwd | Print the current directory path you are in | pwd |
-| ls | List files | ls -la |
+| ls | List files and directories. Common flags: `-l` (detailed view), `-a` (show hidden files), `-h` (human-readable sizes) | ls -lah |
 | cd | Change directory | cd /usr/local |
 | mkdir | Make a new directory | mkdir test_folder |
 | touch | Create an empty file | touch file.txt |
