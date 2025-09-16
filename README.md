@@ -62,3 +62,10 @@ Examples:
 - grep 'TODO' README.md
 - grep -Rin 'error' .        # recursive, case-insensitive, with line numbers
 - grep -E 'foo|bar' file.txt # extended regex (alternation)
+
+### find
+Search for files and directories based on criteria.
+Examples:
+- find . -name 'file.txt'         # find a file by name
+- find . -type d -name 'backup'   # find directories named 'backup'
+- find . -size +10M               # find files larger than 10MB
