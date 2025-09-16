@@ -28,3 +28,9 @@
 | git merge | Merge a branch into main | git merge branch_name |
 | git push | Push changes to GitHub | git push origin main |
 
+
+### touch
+Creates an empty file or updates the timestamp.
+Examples:
+- `touch notes.txt`
+- `touch -t 202501011200 file.txt`  # set specific timestamp (YYYYMMDDhhmm)
